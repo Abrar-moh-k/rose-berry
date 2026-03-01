@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عروض Rose Berry للعيد 🎉</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- أضف رابط ملف CSS هنا -->
+     <style>
+     /* ==============================
+   متغيرات الألوان الرئيسية
+   ============================== */
+:root {
+    --primary-color: #ff477e;
+    --primary-dark: #e91e63;
+    --secondary-color: #2d3436;
+    --gold-color: #f1c40f;
+    --gold-dark: #f39c12;
+    --bg-color: #fdf2f7;
+    --white: #ffffff;
+    --text-color: #333333;
+    --text-light: #666666;
+    --shadow: 0 10px 30px rgba(255, 71, 126, 0.15);
+    --shadow-hover: 0 15px 40px rgba(255, 71, 126, 0.25);
+}
+
+/* ==============================
+   الإعدادات الأساسية
+   ============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Cairo', Tahoma, Arial, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==============================
+   الهيدر
+   ============================== */
+header {
+    background: var(--white);
+    padding: 15px 20px;
+    text-align: center;
+    box-shadow: 0 2px 15px rgba(255, 71, 126, 0.08);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    color: var(--primary-color);
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--gold-color);
+}
+
+/* ==============================
+   البانر الرئيسي (Hero)
+   ============================== */
+.hero {
+    background: linear-gradient(135deg, #ff477e 0%, #ff6b95 50%, #ff477e 100%);
+    color: var(--white);
+    padding: 80px 20px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    top: -30%;
+    left: -30%;
+    width: 160%;
+    height: 160%;
+    background: radial-gradient(circle, rgba(255,255,255,0.15) 0%, transparent 60%);
+    animation: rotate 15s linear infinite;
+}
+
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+    text-shadow: 3px 3px 10px rgba(0,0,0,0.2);
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    opacity: 0.95;
+}
+
+.hero .highlight {
+    display: inline-block;
+    background: var(--gold-color);
+    color: #1a1a1a;
+    padding: 10px 25px;
+    border-radius: 30px;
+    font-weight: 800;
+    font-size: 1.1rem;
+    box-shadow: 0 5px 20px rgba(241, 196, 15, 0.4);
+}
+
+/* ==============================
+   عداد الوقت التنازلي
+   ============================== */
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 35px;
+    flex-wrap: wrap;
+}
+
+.time-box {
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(10px);
+    padding: 18px 22px;
+    border-radius: 15px;
+    min-width: 90px;
+    border: 2px solid rgba(255,255,255,0.4);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.time-box span {
+    display: block;
+    font-weight: 900;
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.time-box small {
+    display: block;
+    font-size: 0.85rem;
+    margin-top: 5px;
+    opacity: 0.9;
+}
+
+/* ==============================
+   قسم المنتجات
+   ============================== */
+.products-section {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+    color: var(--primary-color);
+    font-size: 2.2rem;
+    font-weight: 800;
+    position: relative;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(to right, var(--primary-color), var(--gold-color));
+    margin: 15px auto 0;
+    border-radius: 2px;
+}
+
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 35px;
+}
+
+/* ==============================
+   بطاقة المنتج
+   ============================== */
+.product-card {
+    background: var(--white);
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: all 0.4s ease;
+    position: relative;
+    border: 3px solid transparent;
+}
+
+.product-card:hover {
+    transform: translateY(-12px);
+    box-shadow: var(--shadow-hover);
+    border-color: var(--primary-color);
+}
+
+.badge {
+    position: absolute;
+    top: 18px;
+    right: 18px;
+    background: linear-gradient(135deg, var(--gold-color), var(--gold-dark));
+    color: #1a1a1a;
+    padding: 8px 18px;
+    border-radius: 25px;
+    font-weight: 900;
+    font-size: 0.95rem;
+    z-index: 10;
+    box-shadow: 0 4px 15px rgba(241, 196, 15, 0.5);
+}
+
+.badge.hot {
+    background: linear-gradient(135deg, #ff4757, #ff6b81);
+    color: white;
+    box-shadow: 0 4px 15px rgba(255, 71, 87, 0.4);
+}
+
+.badge.new {
+    background: linear-gradient(135deg, #2ed573, #7bed9f);
+    color: #1a1a1a;
+    box-shadow: 0 4px 15px rgba(46, 213, 115, 0.4);
+}
+
+.img-container {
+    overflow: hidden;
+    height: 380px;
+    position: relative;
+}
+
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-img {
+    transform: scale(1.08);
+}
+
+.product-details {
+    padding: 25px;
+    text-align: center;
+}
+
+.product-title {
+    font-size: 1.25rem;
+    font-weight: 800;
+    margin-bottom: 18px;
+    color: var(--text-color);
+    line-height: 1.4;
+}
+
+.price-container {
+    margin-bottom: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 1.15rem;
+    font-weight: 600;
+}
+
+.new-price {
+    color: var(--primary-color);
+    font-size: 1.9rem;
+    font-weight: 900;
+}
+
+/* ==============================
+   زر الطلب
+   ============================== */
+.order-btn {
+    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+    color: white;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 35px;
+    width: 100%;
+    font-size: 1.1rem;
+    font-weight: 800;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    box-shadow: 0 6px 25px rgba(255, 71, 126, 0.35);
+}
+
+.order-btn:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 35px rgba(255, 71, 126, 0.5);
+    background: linear-gradient(135deg, #ff5c8d, var(--primary-color));
+}
+
+.order-btn i {
+    font-size: 1.3rem;
+}
+
+/* ==============================
+   مميزات المتجر
+   ============================== */
+.features {
+    background: var(--white);
+    padding: 70px 20px;
+    margin-top: 60px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+    max-width: 1100px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.feature-item {
+    padding: 30px 20px;
+    border-radius: 20px;
+    background: var(--bg-color);
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    transform: translateY(-8px);
+    background: white;
+    box-shadow: var(--shadow);
+}
+
+.feature-item i {
+    font-size: 2.8rem;
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    background: white;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    box-shadow: 0 5px 20px rgba(255, 71, 126, 0.15);
+}
+
+.feature-item h3 {
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    color: var(--text-color);
+}
+
+.feature-item p {
+    font-size: 0.95rem;
+    color: var(--text-light);
+}
+
+/* ==============================
+   آراء العملاء
+   ============================== */
+.testimonials {
+    padding: 70px 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.testimonial-card {
+    background: var(--white);
+    padding: 28px;
+    border-radius: 18px;
+    margin-bottom: 22px;
+    border-right: 5px solid var(--primary-color);
+    box-shadow: 0 5px 25px rgba(0,0,0,0.05);
+}
+
+.stars {
+    color: var(--gold-color);
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+.stars i {
+    margin-left: 3px;
+}
+
+.testimonial-text {
+    color: var(--text-light);
+    line-height: 1.7;
+    margin-bottom: 15px;
+    font-size: 1rem;
+}
+
+.customer-name {
+    font-weight: 800;
+    color: var(--primary-color);
+}
+
+/* ==============================
+   الأسئلة الشائعة
+   ============================== */
+.faq {
+    padding: 60px 20px;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    background: var(--white);
+    padding: 22px;
+    margin-bottom: 18px;
+    border-radius: 15px;
+    border-right: 5px solid var(--gold-color);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.04);
+}
+
+.faq-item h4 {
+    margin-bottom: 10px;
+    color: var(--text-color);
+    font-size: 1.1rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.faq-item h4 i {
+    color: var(--primary-color);
+}
+
+.faq-item p {
+    color: var(--text-light);
+    font-size: 0.98rem;
+    line-height: 1.6;
+    padding-right: 30px;
+}
+
+/* ==============================
+   زر الواتساب العائم
+   ============================== */
+.whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    background: linear-gradient(135deg, #25d366, #20bd5a);
+    color: white;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    box-shadow: 0 6px 25px rgba(37, 211, 102, 0.45);
+    z-index: 9999;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.12);
+    box-shadow: 0 10px 35px rgba(37, 211, 102, 0.55);
+}
+
+.whatsapp-float span {
+    display: none;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.6); }
+    70% { box-shadow: 0 0 0 18px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+
+/* ==============================
+   الفوتر
+   ============================== */
+footer {
+    background: linear-gradient(135deg, #2d3436, #1e272e);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.social-links {
+    margin-bottom: 25px;
+}
+
+.social-links a {
+    display: inline-block;
+    color: white;
+    font-size: 26px;
+    margin: 0 14px;
+    transition: all 0.3s ease;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    background: rgba(255,255,255,0.1);
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+    background: white;
+    transform: translateY(-5px);
+}
+
+.footer-text {
+    opacity: 0.7;
+    font-size: 0.95rem;
+}
+
+/* ==============================
+   التوافق مع الجوال
+   ============================== */
+@media (max-width: 768px) {
+    /* البانر */
+    .hero {
+        padding: 55px 18px;
+    }
+    
+    .hero h1 {
+        font-size: 2.1rem;
+    }
+    
+    .hero p {
+        font-size: 1.1rem;
+    }
+    
+    .hero .highlight {
+        font-size: 1rem;
+        padding: 8px 20px;
+    }
+    
+    /* العداد */
+    .countdown {
+        gap: 10px;
+    }
+    
+    .time-box {
+        padding: 12px 14px;
+        min-width: 70px;
+    }
+    
+    .time-box span {
+        font-size: 1.5rem;
+    }
+    
+    .time-box small {
+        font-size: 0.75rem;
+    }
+    
+    /* المنتجات */
+    .products-section {
+        padding: 40px 15px;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+        margin-bottom: 30px;
+    }
+    
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+    
+    .img-container {
+        height: 320px;
+    }
+    
+    .product-details {
+        padding: 20px;
+    }
+    
+    .product-title {
+        font-size: 1.1rem;
+    }
+    
+    /* زر الواتساب */
+    .whatsapp-float {
+        width: auto;
+        padding: 14px 28px;
+        border-radius: 35px;
+        bottom: 18px;
+        right: 18px;
+        left: 18px;
+        font-size: 1rem;
+        justify-content: center;
+        gap: 10px;
+        animation: none;
+    }
+    
+    .whatsapp-float i {
+        font-size: 1.3rem;
+    }
+    
+    .whatsapp-float span {
+        display: inline;
+    }
+    
+    /* المميزات */
+    .features {
+        padding: 45px 15px;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+    
+    .feature-item {
+        padding: 20px 12px;
+    }
+    
+    .feature-item i {
+        font-size: 2rem;
+        width: 60px;
+        height: 60px;
+        line-height: 60px;
+    }
+    
+    /* الأسئلة */
+    .faq-item {
+        padding: 18px;
+    }
+    
+    .faq-item h4 {
+        font-size: 1rem;
+    }
+    
+    .faq-item p {
+        padding-right: 0;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 22px;
+    }
+    
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .new-price {
+        font-size: 1.6rem;
+    }
+}
+</style>
+</head>
+<body>
+
+    <!-- الهيدر -->
+    <header>
+        <div class="logo">ROSE <span>BERRY</span> <i class="fas fa-heart"></i></div>
+    </header>
+
+    <!-- البانر الرئيسي -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>🎉 عروض العيد الكبرى 🎉</h1>
+            <p>أحدث التشكيلات الحصرية بأسعار مميزة</p>
+            <span class="highlight">خصم يصل لـ 50% لفترة محدودة</span>
+            
+            <!-- عداد الوقت -->
+            <div class="countdown" id="countdown">
+                <div class="time-box"><span id="days">00</span><small>يوم</small></div>
+                <div class="time-box"><span id="hours">00</span><small>ساعة</small></div>
+                <div class="time-box"><span id="minutes">00</span><small>دقيقة</small></div>
+                <div class="time-box"><span id="seconds">00</span><small>ثانية</small></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- قسم المنتجات -->
+    <section class="products-section">
+        <h2 class="section-title">✨ تشكيلة العيد المميزة</h2>
+        
+        <div class="products-grid">
+            
+            <!-- المنتج الأول -->
+            <div class="product-card">
+                <div class="badge">خصم 40%</div>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=500" alt="فستان سوارية" class="product-img">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-title">فستان سوارية فاخر للعيد</h3>
+                    <div class="price-container">
+                        <span class="old-price">299 ر.س</span>
+                        <span class="new-price">179 ر.س</span>
+                    </div>
+                    <button class="order-btn" onclick="orderProduct('فستان سوارية فاخر - 179 ر.س')">
+                        <i class="fab fa-whatsapp"></i> اطلب الآن
+                    </button>
+                </div>
+            </div>
+
+            <!-- المنتج الثاني -->
+            <div class="product-card">
+                <div class="badge hot">الأكثر مبيعاً</div>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1539008835657-9e8e9680c956?w=500" alt="طقم أنيق" class="product-img">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-title">طقم أنيق للعيد (خمار + فستان)</h3>
+                    <div class="price-container">
+                        <span class="old-price">350 ر.س</span>
+                        <span class="new-price">249 ر.س</span>
+                    </div>
+                    <button class="order-btn" onclick="orderProduct('طقم أنيق للعيد - 249 ر.س')">
+                        <i class="fab fa-whatsapp"></i> اطلب الآن
+                    </button>
+                </div>
+            </div>
+
+            <!-- المنتج الثالث -->
+            <div class="product-card">
+                <div class="badge new">جديد العيد</div>
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=500" alt="عباية ساتان" class="product-img">
+                </div>
+                <div class="product-details">
+                    <h3 class="product-title">عباية ملكية ساتان فاخرة</h3>
+                    <div class="price-container">
+                        <span class="old-price">450 ر.س</span>
+                        <span class="new-price">299 ر.س</span>
+                    </div>
+                    <button class="order-btn" onclick="orderProduct('عباية ملكية ساتان - 299 ر.س')">
+                        <i class="fab fa-whatsapp"></i> اطلب الآن
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- مميزات المتجر -->
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-item">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>شحن سريع</h3>
+                <p>خلال 2-4 أيام داخل السعودية</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-money-bill-wave"></i>
+                <h3>دفع عند الاستلام</h3>
+                <p>ادفع عند وصول الطلب لباب منزلك</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-undo"></i>
+                <h3>استبدال سهل</h3>
+                <p>خلال 7 أيام من الاستلام</p>
+            </div>
+            <div class="feature-item">
+                <i class="fas fa-star"></i>
+                <h3>جودة عالية</h3>
+                <p>أفضل الخامات بأفضل الأسعار</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- آراء العملاء -->
+    <section class="testimonials">
+        <h2 class="section-title">💬 آراء عملائنا</h2>
+        
+        <div class="testimonial-card">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"منتجات روووعة والقماش جودة عالية، توصيل سريع，感谢"</p>
+            <p class="customer-name">- 阿伊莎</p>
+        </div>
+        
+        <div class="testimonial-card">
+            <div class="stars">
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+                <i class="fas fa-star"></i>
+            </div>
+            <p class="testimonial-text">"الله يسعدكم طلبت لللهelightعيد والful outfits 🤍"</p>
+            <p class="customer-name">- نورة</p>
+        </div>
+    </section>
+
+    <!-- الأسئلة الشائعة -->
+    <section class="faq">
+        <h2 class="section-title">❓ أسئلة شائعة</h2>
+        
+        <div class="faq-item">
+            <h4><i class="fas fa-truck"></i> كم مدة التوصيل؟</h4>
+            <p>من 2 إلى 4 أيام عمل داخل المملكة العربية السعودية</p>
+        </div>
+        
+        <div class="faq-item">
+            <h4><i class="fas fa-money-bill-alt"></i> هل يوجد دفع عند الاستلام؟</h4>
+            <p>نعم، متاح الدفع عند استلام الطلب بدون أي رسوم إضافية</p>
+        </div>
+        
+        <div class="faq-item">
+            <h4><i class="fas fa-exchange-alt"></i> هل يمكنني استبدال المنتج؟</h4>
+            <p>نعم، يمكنك استبدال المنتج خلال 7 أيام من الاستلام</p>
+        </div>
+    </section>
+
+    <!-- زر الواتساب العائم -->
+    <a href="https://wa.me/966500000000" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>اطلب الآن</span>
+    </a>
+
+    <!-- الفوتر -->
+    <footer>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-snapchat"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-tiktok"></i></a>
+        </div>
+        <p class="footer-text">جميع الحقوق محفوظة © 2024 Rose Berry</p>
+    </footer>
+
+    <!-- كود الجافاسكريبت -->
+    <script>
+        // ==============================
+        // 1. عداد الوقت التنازلي
+        // ==============================
+        
+        // تاريخ نهاية العيد (تعديل التاريخ حسب الحاجة)
+        const endDate = new Date();
+        endDate.setDate(endDate.getDate() + 5); // 5 أيام من الآن
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const distance = endDate - now;
+
+            if (distance < 0) {
+                document.getElementById("countdown").innerHTML = "انتهى العرض";
+                return;
+            }
+
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+
+        // ==============================
+        // 2. دالة الطلب عبر الواتساب
+        // ==============================
+        
+        function orderProduct(productName) {
+            // استبدل الرقم برقم المتجر
+            const phoneNumber = "966500000000"; 
+            const message = `مرحباً، أرغب في طلب:\n${productName}\n\nاسم الكامل:\nرقم الجوال:\nالعنوان:\nشكراً`;
+            const encodedMessage = encodeURIComponent(message);
+            const url = `https://wa.me/${phoneNumber}?text=${encodedMessage}`;
+            window.open(url, '_blank');
+        }
+
+        // ==============================
+        // 3. زر الواتساب العائم
+        // ==============================
+        
+        // تم تعيين الرابط في الـ HTML أعلاه
+
+        // ==============================
+        // 4. تأثير عند التمرير
+        // ==============================
+        
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = "1";
+                    entry.target.style.transform = "translateY(0)";
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.product-card, .feature-item, .testimonial-card, .faq-item').forEach(el => {
+            el.style.opacity = "0";
+            el.style.transform = "translateY(20px)";
+            el.style.transition = "all 0.6s ease";
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
